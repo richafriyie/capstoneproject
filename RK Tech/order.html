@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order | RK Tech Evolution</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">RK TECH EVOLUTION</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Toggle navigation menu"
+      >
+        ☰ Menu
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="order.html" class="active" aria-current="page">Order</a></li>
+        </ul>
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">
+          Dark Mode
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-layout">
+      <section aria-labelledby="contactHeading">
+        <h1 id="contactHeading">Place an Order</h1>
+        <p class="lead">
+           Make an order? Send your request below.
+        </p>
+
+        <form id="orderForm" class="order-form" novalidate>
+          <div class="form-group">
+            <label for="fullName">Your Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="RK Tech Evolution" required />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="rktechevolution@gmail.com" required />
+            <small class="error-msg" id="emailError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Place an Order</label>
+            <select id="topic" name="topic">
+              <option value="reserve">Laptop</option>
+              <option value="quote">Phone</option>
+              <option value="support">Audio</option>
+              <option value="support">Gaming</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Shipping Address<span aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="e.g. KNUST-College of Engineering, Kumasi-Ghana"
+              required
+            ></textarea>
+            <small class="error-msg" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Place Order</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <aside class="info-card" aria-label="Store Hours and Location">
+        <img
+          src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80"
+          alt="Modern electronics showroom counter displaying laptops and accessories"
+        />
+        <div class="info-body">
+          <h2>Working Hours</h2>
+          
+          <p><strong>Mon-Wed:</strong> 9:00 AM – 6:00 PM</p>
+          <p><strong>Thur:</strong> 11:00 AM – 9:00 PM</p>
+          <p><strong>Fri:</strong> 8:00 AM – 5:00 PM</p>
+          <p><strong>Saturday:</strong> 10:00 AM – 3:00 PM</p>
+          <p><strong>Sunday:</strong> Closed</p>
+          <p><strong>Support Line:</strong> +233 (0) 54 211 5343</p>
+
+           <aside class="info-card" aria-label="Store Hours and Location">
+        <img
+          src="me.jpeg"
+          alt="About me"
+        />
+        <div class="info-body">
+          <h2>About Me</h2>
+          <p>My Name is Richard Kofi Afriyie, a first year Computer Engineering Student in Kwame Nkrumah University of Science and Technology(KNUST).</p>
+          
+        </div>
+      </aside>
+        </div>
+      </aside>
+    </div>
+
+
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> RK Tech Evolution. Mon – Sat [9:00 AM – 6:00 PM]</p>
+      <nav aria-label="Footer Navigation">
+        <a href="index.html">Home</a> ·
+        <a href="order.html">Order</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
